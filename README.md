@@ -9,7 +9,7 @@ Portfolio with a live RAG chat → **[portfolio-gaddiel-s-projects.vercel.app](h
 **Currently shipping**
 
 - **RAG Knowledge Assistant (Prototype)** — self-hosted on Llama 3 + Qdrant + FastAPI. Built to learn end-to-end production AI patterns for regulated, on-prem contexts. Citations on every answer; custom eval harness for retrieval quality.
-- **DB Change Executor** — Streamlit internal tool that lets non-engineers run safe DB operations via JSON config. Used to reconcile 2M+ records during a core-banking migration.
+- **DB Change Executor** — Streamlit internal tool that lets non-engineers run safe DB operations via JSON config. Used to reconcile 4M+ records during a core-banking migration.
 - **Finacle ↔ ProcessMaker ↔ Alfresco ↔ SWIFT integrations** — end-to-end via REST APIs, CMIS, and secure SSH.
 
 **Stack**
