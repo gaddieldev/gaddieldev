@@ -2,7 +2,7 @@
 
 **Automation Engineer at Guaranty Trust Bank (Ghana).** I build internal tools, integrations, and AI-powered workflows for back-office teams in regulated environments.
 
-Portfolio with a live RAG chat → **[portfolio-gaddiel-s-projects.vercel.app](https://portfolio-gaddiel-s-projects.vercel.app)**
+Portfolio with a live RAG chat → **[gaddieldev.vercel.app](https://gaddieldev.vercel.app)**
 
 ---
 
